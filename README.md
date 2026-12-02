@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Vishal</h1>
 <h3 align="center">Building ideas, learning continuously, and enjoying the process.</h3>
 
-<p align="left">
-  <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fthevishalmisra&icon=github&color=%23198754" alt="Views" />
-</p>
-
 - 🚀 Turning ideas into real-world applications
 
 - 🌱 currently **learning, experimenting, and improving e̶v̶e̶r̶y̶d̶a̶y̶**
