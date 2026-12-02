@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vishal</h1>
 <h3 align="center">Building ideas, learning continuously, and enjoying the process.</h3>
-<img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
 <p align="left">
   <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fthevishalmisra&icon=github&color=%23198754" alt="Views" />
