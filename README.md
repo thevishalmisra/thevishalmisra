@@ -13,6 +13,8 @@
 
 - ⚡ Fun fact **My mind clicks only when things hit hard.**
 
+-  ✨ **30 public repos, 5+ private repos**— where focused on building real products
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://portfolio-main-ebon-three.vercel.app/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Raising%20Hand.png" alt="portfolio" height="36" width="36" /></a> &nbsp;&nbsp;
