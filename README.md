@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **Anything you think falls under my domain of knowledge.**
 
-- 📫 How to reach me **ramanvishal29@email.com** or https://tinyurl.com/bdfhmum2 
+- 📫 How to reach me **ramanvishal29@email.com** or https://portfolio-main-two-pi.vercel.app/
 
 - ⚡ Fun fact **My mind clicks only when things hit hard.**
 
