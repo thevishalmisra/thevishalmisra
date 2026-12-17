@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Vishal</h1>
+ <h1 align="center">Hi 👋, I'm Vishal</h1>
 <h3 align="center">Building ideas, learning continuously, and enjoying the process.</h3>
 
 <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
@@ -21,54 +21,6 @@
   <a href="https://www.linkedin.com/in/vishal-raman-80b60525b/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vishal-raman" height="30" width="40" /></a> &nbsp;&nbsp;
   <a href="https://medium.com/@thevishalmisra" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="medium" height="30" width="40" /></a> &nbsp;&nbsp;
   <a href="mailto:ramanvishal29@email.com" target="_blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="email" height="28" width="36" /></a>
-</p>
-
-<h3 align="left">Tech Stacks:</h3>
-
-<p align="left">
-  <strong>Languages:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=java,js,ts" height="40" alt="Java, JavaScript, TypeScript"/>
-</p>
-
-<p align="left">
-  <strong>Frontend:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite,bootstrap" height="40" alt="Frontend Skills"/>
-</p>
-
-<p align="left">
-  <strong>Backend:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,redis" height="40" alt="Backend Skills"/>
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat&logo=fastapi&logoColor=white" height="25"/>
-  <img src="https://img.shields.io/badge/JWT_Authentication-000000?style=flat&logo=jsonwebtokens&logoColor=white" height="25"/>
-  <img src="https://img.shields.io/badge/Load_Balancing-4285F4?style=flat" height="25"/>
-</p>
-
-<p align="left">
-  <strong>AI:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/>
-  <img src="https://img.shields.io/badge/MCV-555555?style=flat" height="25"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" height="25"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" height="25"/>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat" height="25"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-412991?style=flat&logo=openai&logoColor=white" height="25"/>
-</p>
-
-<p align="left">
-  <strong>Database:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="40" alt="MongoDB, MySQL"/>
-</p>
-
-<p align="left">
-  <strong>Cloud & DevOps:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=docker,git,firebase" height="40" alt="Docker, Git, Firebase"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-Git_Workflows-2496ED?style=flat&logo=githubactions&logoColor=white" height="25"/>
-  <img src="https://img.shields.io/badge/Environment_Configuration-555555?style=flat" height="25"/>
-</p>
-
-<p align="left">
-  <strong>Tools & Platforms:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" height="40" alt="Tools and Platforms"/>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" height="25"/>
 </p>
 
 <h2 align="center">📊 GitHub Statistics</h2>
